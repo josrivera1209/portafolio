@@ -42,16 +42,6 @@ const Hero = () => {
                 Siempre estoy interesado en colaborar en proyectos interesantes y en contribuir al código abierto.
             </motion.p>
 
-            <motion.button 
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.4 }}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-zinc-100 text-zinc-950 px-8 py-3 rounded-full font-medium hover:bg-white transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.1)]"
-            >
-                Ver mis proyectos
-            </motion.button>
         </section>
     );
 };
