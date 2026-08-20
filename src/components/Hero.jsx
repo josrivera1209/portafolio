@@ -1,28 +1,57 @@
+import { motion } from 'framer-motion';
+
 const Hero = () => {
     return (
-        <section className="min-h-screen flex flex-col justify-center items-start px-8 md:px-24 bg-slate-900 text-white">
-            <p className="text-teal-400 font-mono mb-4 tracking-wide">
+        <section className="min-h-screen flex flex-col justify-center items-start px-8 md:px-24 bg-zinc-950 text-zinc-50">
+            <motion.p 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5 }}
+                className="text-zinc-400 font-mono mb-6 tracking-wide text-sm"
+            >
                 Hola, mi nombre es
-            </p>
+            </motion.p>
 
-            <h1 className="text-5xl md:text-7xl font-bold text-slate-100 mb-4">
+            <motion.h1 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.1 }}
+                className="text-5xl md:text-7xl font-extrabold tracking-tight text-zinc-100 mb-4"
+            >
                 José Armando Rivera Jaimes.
-            </h1>
+            </motion.h1>
 
-            <h2 className="text-4xl md:text-6xl font-bold text-slate-400 mb-6">
+            <motion.h2 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.2 }}
+                className="text-4xl md:text-6xl font-bold tracking-tight text-zinc-500 mb-8"
+            >
                 Ingeniero en Desarrollo de Software.
-            </h2>
+            </motion.h2>
 
-            <p className="max-w-2xl text-slate-400 text-lg mb-10 leading-relaxed">
+            <motion.p 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.3 }}
+                className="max-w-2xl text-zinc-400 text-lg mb-10 leading-relaxed font-light"
+            >
                 Soy desarrollador de software especializado en desarrollo front-end y UI/UX, 
                 y me apasiona crear aplicaciones web y móviles modernas, adaptativas y fáciles de usar. 
                 Me gusta convertir ideas en soluciones digitales funcionales, al tiempo que aprendo continuamente, mejoro mis habilidades y exploro nuevas tecnologías. 
                 Siempre estoy interesado en colaborar en proyectos interesantes y en contribuir al código abierto.
-            </p>
+            </motion.p>
 
-            <button className="border border-teal-400 text-teal-400 px-8 py-4 rounded hover:bg-teal-400/10 transition-colors duration-300 font-mono">
+            <motion.button 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.4 }}
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="bg-zinc-100 text-zinc-950 px-8 py-3 rounded-full font-medium hover:bg-white transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.1)]"
+            >
                 Ver mis proyectos
-            </button>
+            </motion.button>
         </section>
     );
 };
