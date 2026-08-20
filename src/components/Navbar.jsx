@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Sun, Moon, Languages } from 'lucide-react';
+import { translations } from '../translations'; 
 
-const Navbar = () => {
+const Navbar = ({ language, setLanguage }) => {
     const [isDarkMode, setIsDarkMode] = useState(true);
-    const [language, setLanguage] = useState('ES');
+    const t = translations[language].nav; 
 
-    // Efecto para inyectar la clase 'dark' en el HTML
     useEffect(() => {
         if (isDarkMode) {
             document.documentElement.classList.add('dark');
@@ -16,11 +16,11 @@ const Navbar = () => {
     }, [isDarkMode]);
 
     const navLinks = [
-        { name: 'Acerca de mí', href: '#acerca' },
-        { name: 'Proyectos', href: '#proyectos' },
-        { name: 'Experiencia', href: '#experiencia' },
-        { name: 'Educación', href: '#educacion' },
-        { name: 'Contacto', href: '#contacto' }
+        { name: t.about, href: '#acerca' },
+        { name: t.projects, href: '#proyectos' },
+        { name: t.experience, href: '#experiencia' },
+        { name: t.education, href: '#educacion' },
+        { name: t.contact, href: '#contacto' }
     ];
 
     return (
@@ -29,7 +29,6 @@ const Navbar = () => {
                 initial={{ y: -50, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                // Agregamos colores para modo claro y oscuro en el fondo del menú
                 className="flex items-center gap-6 px-6 py-3 bg-white/70 dark:bg-zinc-900/70 backdrop-blur-md rounded-full border border-zinc-200 dark:border-zinc-800 shadow-2xl transition-colors duration-300"
             >
                 <ul className="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-600 dark:text-zinc-300">
@@ -47,7 +46,7 @@ const Navbar = () => {
                 <div className="flex items-center gap-4 text-zinc-500 dark:text-zinc-400">
                     <button 
                         onClick={() => setLanguage(language === 'ES' ? 'EN' : 'ES')}
-                        className="flex items-center gap-1 hover:text-zinc-900 dark:hover:text-white transition-colors text-sm font-bold"
+                        className="flex items-center gap-1 hover:text-zinc-900 dark:hover:text-white transition-colors text-sm font-bold w-12"
                         title="Cambiar idioma"
                     >
                         <Languages size={18} />
