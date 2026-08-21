@@ -8,7 +8,7 @@ const Projects = ({ language }) => {
 
     return (
         <section id="proyectos" className="py-20 px-8 md:px-24">
-            <motion.h2 
+            <motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -26,13 +26,16 @@ const Projects = ({ language }) => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: index * 0.1 }}
-                        whileHover={{ y: -10 }} 
+                        whileHover={{ y: -10 }}
                         className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl overflow-hidden shadow-lg dark:shadow-none transition-colors duration-300 flex flex-col"
                     >
-                        {/* Espacio reservado para la imagen */}
-                        <div className="h-48 bg-zinc-200 dark:bg-zinc-800 flex items-center justify-center transition-colors duration-300">
-                            <ImageIcon className="text-zinc-400 dark:text-zinc-600 w-12 h-12" />
-                            <span className="sr-only">Imagen del proyecto</span>
+                        {/* Contenedor de la imagen */}
+                        <div className="h-48 w-full bg-zinc-200 dark:bg-zinc-800 overflow-hidden">
+                            <img
+                                src={project.image}
+                                alt={`Vista previa del proyecto ${project.title}`}
+                                className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                            />
                         </div>
 
                         {/* Contenido de la tarjeta */}
@@ -50,8 +53,8 @@ const Projects = ({ language }) => {
                             {/* Etiquetas de tecnologías */}
                             <div className="flex flex-wrap gap-2 mb-6">
                                 {project.tech.map((tech, i) => (
-                                    <span 
-                                        key={i} 
+                                    <span
+                                        key={i}
                                         className="px-3 py-1 bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 text-xs font-medium rounded-full transition-colors duration-300"
                                     >
                                         {tech}
@@ -67,9 +70,9 @@ const Projects = ({ language }) => {
                                         <span>{t.privateRepo}</span>
                                     </div>
                                 ) : (
-                                    <a 
-                                        href={project.github} 
-                                        target="_blank" 
+                                    <a
+                                        href={project.github}
+                                        target="_blank"
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center gap-2 text-zinc-900 dark:text-zinc-100 hover:text-teal-600 dark:hover:text-teal-400 transition-colors text-sm font-medium"
                                     >

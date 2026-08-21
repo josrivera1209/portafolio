@@ -24,7 +24,8 @@ export const translations = {
           description: "Desarrollé el Front-End móvil para agilizar el registro y gestión de pedidos. Implementé más de 21 pantallas responsivas enfocadas en UX/UI, rendimiento y navegación intuitiva. Participé en la documentación técnica y manuales de usuario para la entrega final.",
           tech: ["Flutter", "Dart", "Material Design", "UX/UI"],
           github: null, // null indica que es privado
-          isPrivate: true
+          isPrivate: true,
+          image: "/harsi.jpg" // Ruta de la imagen del proyecto
         },
         {
           title: "Gugar — Logística y Rutas (Proyecto colaborativo)",
@@ -32,7 +33,8 @@ export const translations = {
           description: "Desarrollé una interfaz web responsiva para la gestión y visualización de rutas de reparto, permitiendo al personal operativo consultar recorridos y optimizar la toma de decisiones. Proyecto centrado en claridad visual y accesibilidad.",
           tech: ["Flutter", "Dart", "Material Design", "Responsive Design"],
           github: "https://github.com/NoemiArango/GugarFront",
-          isPrivate: false
+          isPrivate: false,
+          image: "/gugar.jpg" // Ruta de la imagen del proyecto
         },
         {
           title: "Sistema de Notificaciones SMS — CFE",
@@ -40,7 +42,8 @@ export const translations = {
           description: "Diseñé y desarrollé un módulo Front-End responsivo para un sistema corporativo de envío de notificaciones. La interfaz facilitó la gestión de mensajes internos, priorizando la usabilidad y cumpliendo estrictos estándares de seguridad institucionales.",
           tech: ["Angular", "TypeScript", "Bootstrap", "HTML5"],
           github: null,
-          isPrivate: true
+          isPrivate: true,
+          image: "/cfe.jpg" // Ruta de la imagen del proyecto
         }
       ]
     }
@@ -70,7 +73,8 @@ export const translations = {
           description: "Developed the mobile Front-End to streamline order registration and management. Implemented over 21 responsive screens focused on UX/UI, performance, and intuitive navigation. Contributed to technical documentation and user manuals.",
           tech: ["Flutter", "Dart", "Material Design", "UX/UI"],
           github: null,
-          isPrivate: true
+          isPrivate: true,
+          image: "/harsi.jpg" // Ruta de la imagen del proyecto
         },
         {
           title: "Gugar — Logistics & Routing (Collaborative Project)",
@@ -78,7 +82,8 @@ export const translations = {
           description: "Developed a responsive web interface for managing and visualizing delivery routes, enabling operational staff to review paths and optimize decision-making. Focused on visual clarity and accessibility.",
           tech: ["Flutter", "Dart", "Material Design", "Responsive Design"],
           github: "https://github.com/NoemiArango/GugarFront",
-          isPrivate: false
+          isPrivate: false,
+          image: "/gugar.jpg" // Ruta de la imagen del proyecto
         },
         {
           title: "SMS Notification System — CFE",
@@ -86,7 +91,8 @@ export const translations = {
           description: "Designed and developed a responsive Front-End module for a corporate SMS notification system. The interface streamlined internal message management, prioritizing usability and strict institutional security standards.",
           tech: ["Angular", "TypeScript", "Bootstrap", "HTML5"],
           github: null,
-          isPrivate: true
+          isPrivate: true,
+          image: "/cfe.jpg" // Ruta de la imagen del proyecto
         }
       ]
     }
