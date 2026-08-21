@@ -5,7 +5,7 @@ const Hero = ({ language }) => {
     const t = translations[language].hero; 
 
     return (
-        <section className="min-h-screen flex flex-col justify-center items-start px-8 md:px-24">
+        <section id="acerca" className="min-h-screen flex flex-col justify-center items-start px-8 md:px-24">
             <motion.p 
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
