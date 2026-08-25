@@ -11,6 +11,37 @@ export const translations = {
       greeting: "Hola, mi nombre es",
       role: "Ingeniero en Desarrollo de Software.",
       description: "Soy desarrollador de software especializado en desarrollo front-end y UI/UX, y me apasiona crear aplicaciones web y móviles modernas, adaptativas y fáciles de usar. Me gusta convertir ideas en soluciones digitales funcionales, al tiempo que aprendo continuamente, mejoro mis habilidades y exploro nuevas tecnologías. Siempre estoy interesado en colaborar en proyectos interesantes y en contribuir al código abierto.",
+      cvButton: "Descargar CV",
+      cvFile: "/CV_2026.pdf",
+      profileImage: "/perfil.jpg",
+      skillsTitle: "Habilidades Técnicas",
+      techSkills: [
+        { category: "Lenguajes", items: "HTML5, CSS3, JavaScript, TypeScript, Java, Python, Dart" },
+        { category: "Frameworks & Librerías", items: "Angular, Tailwind CSS, Bootstrap, Laravel, Flutter, Ionic" },
+        { category: "Databases & Backend", items: "MySQL, MongoDB, Supabase, NoSQL" },
+        { category: "Herramientas", items: "Android Studio, Visual Studio, Postman, Thunder Client, Git, XAMPP" },
+        { category: "Diseño UI/UX", items: "Figma, Adobe XD" },
+        { category: "Metodologías", items: "API REST, Diseño centrado en el usuario, Wireframing, Usabilidad, Diseño Responsive, Metodologías Ágiles" }
+      ],
+      softSkillsTitle: "Habilidades Blandas",
+      softSkills: ["Resolución de problemas", "Comunicación", "Atención al detalle", "Aprendizaje continuo", "Pensamiento centrado en el usuario", "Organización", "Adaptabilidad", "Responsabilidad", "Pensamiento analítico"],
+      languagesTitle: "Idiomas",
+      languages: ["Español (Nativo)", "Inglés (B1 Intermedio Conversacional)"],
+      dropdownTitle: "Certificaciones y Aprendizaje",
+      certsTitle: "Certificaciones Destacadas",
+      learningTitle: "Actualmente Aprendiendo",
+      certifications: [
+        { name: "Iniciación al desarrollo con IA (BIG school)", date: "Marzo 2026" },
+        { name: "Google AI Essentials (Google)", date: "Junio 2025" },
+        { name: "Descubriendo el Emprendimiento (Cisco)", date: "Febrero 2025" },
+        { name: "Introducción a la Ciberseguridad (Cisco)", date: "Diciembre 2024" },
+        { name: "Partner: PCAP - Programming Essentials in Python (Cisco)", date: "Marzo 2024" },
+        { name: "Introduction to IoT (Cisco)", date: "Noviembre 2023" },
+        { name: "IoT Fundamentals: Big Data & Analytics (Cisco)", date: "Abril 2023" },
+        { name: "IT Essentials: PC Hardware & Software (Cisco)", date: "Diciembre 2022" },
+        { name: "Get Connected (Cisco)", date: "Octubre 2022" }
+      ],
+      learning: "Vite, React, Claude Code, Antigravity, Inteligencia Artificial, Agentes de IA, y tomando cursos constantemente."
     },
     projects: {
       title: "Mis Proyectos",
@@ -22,9 +53,9 @@ export const translations = {
           date: "Enero 2026 – Abril 2026",
           description: "Desarrollé el Front-End móvil para agilizar el registro y gestión de pedidos. Implementé más de 21 pantallas responsivas enfocadas en UX/UI, rendimiento y navegación intuitiva. Participé en la documentación técnica y manuales de usuario para la entrega final.",
           tech: ["Flutter", "Dart", "Material Design", "UX/UI", "Responsive Design"],
-          github: null, // null indica que es privado
+          github: null,
           isPrivate: true,
-          image: "/harsi.jpg" // Ruta de la imagen del proyecto
+          image: "/harsi.jpg"
         },
         {
           title: "Gugar — Logística y Rutas (Proyecto colaborativo)",
@@ -33,7 +64,7 @@ export const translations = {
           tech: ["Flutter", "Dart", "Material Design", "UX/UI", "Responsive Design"],
           github: "https://github.com/NoemiArango/GugarFront",
           isPrivate: false,
-          image: "/gugar.jpg" // Ruta de la imagen del proyecto
+          image: "/gugar.jpg"
         },
         {
           title: "Sistema de Notificaciones SMS — CFE",
@@ -42,7 +73,7 @@ export const translations = {
           tech: ["Angular", "TypeScript", "Bootstrap", "HTML5"],
           github: null,
           isPrivate: true,
-          image: "/cfe.jpg" // Ruta de la imagen del proyecto
+          image: "/cfe.jpg"
         }
       ]
     }
@@ -59,6 +90,37 @@ export const translations = {
       greeting: "Hello, my name is",
       role: "Software Development Engineer.",
       description: "I am a software developer specializing in front-end and UI/UX development, passionate about creating modern, responsive, and user-friendly web and mobile applications. I enjoy turning ideas into functional digital solutions while continuously learning, improving my skills, and exploring new technologies. I am always interested in collaborating on exciting projects and contributing to open source.",
+      cvButton: "Download CV",
+      cvFile: "/CV_2026.pdf",
+      profileImage: "/perfil.jpg",
+      skillsTitle: "Technical Skills",
+      techSkills: [
+        { category: "Languages", items: "HTML5, CSS3, JavaScript, TypeScript, Java, Python, Dart" },
+        { category: "Frameworks & Libraries", items: "Angular, Tailwind CSS, Bootstrap, Laravel, Flutter, Ionic" },
+        { category: "Databases & Backend", items: "MySQL, MongoDB, Supabase, NoSQL" },
+        { category: "Tools", items: "Android Studio, Visual Studio, Postman, Thunder Client, Git, XAMPP" },
+        { category: "UI/UX Design", items: "Figma, Adobe XD" },
+        { category: "Methodologies", items: "REST APIs, User-Centered Design, Wireframing, Usability, Responsive Design, Agile" }
+      ],
+      softSkillsTitle: "Soft Skills",
+      softSkills: ["Problem-solving", "Communication", "Attention to detail", "Continuous learning", "User-centric thinking", "Organization", "Adaptability", "Responsibility", "Analytical thinking"],
+      languagesTitle: "Languages",
+      languages: ["Spanish (Native)", "English (B1 Intermediate)"],
+      dropdownTitle: "Certifications & Learning",
+      certsTitle: "Highlighted Certifications",
+      learningTitle: "Currently Learning",
+      certifications: [
+        { name: "Introduction to AI Development (BIG school)", date: "March 2026" },
+        { name: "Google AI Essentials (Google)", date: "June 2025" },
+        { name: "Discovering Entrepreneurship (Cisco)", date: "February 2025" },
+        { name: "Introduction to Cybersecurity (Cisco)", date: "December 2024" },
+        { name: "Partner: PCAP - Programming Essentials in Python (Cisco)", date: "March 2024" },
+        { name: "Introduction to IoT (Cisco)", date: "November 2023" },
+        { name: "IoT Fundamentals: Big Data & Analytics (Cisco)", date: "April 2023" },
+        { name: "IT Essentials: PC Hardware & Software (Cisco)", date: "December 2022" },
+        { name: "Get Connected (Cisco)", date: "October 2022" }
+      ],
+      learning: "Vite, React, Claude Code, Antigravity, Artificial Intelligence, AI Agents, and constantly taking courses."
     },
     projects: {
       title: "My Projects",
@@ -72,7 +134,7 @@ export const translations = {
           tech: ["Flutter", "Dart", "Material Design", "UX/UI", "Responsive Design"],
           github: null,
           isPrivate: true,
-          image: "/harsi.jpg" // Ruta de la imagen del proyecto
+          image: "/harsi.jpg"
         },
         {
           title: "Gugar — Logistics & Routing (Collaborative Project)",
@@ -81,7 +143,7 @@ export const translations = {
           tech: ["Flutter", "Dart", "Material Design", "UX/UI", "Responsive Design"],
           github: "https://github.com/NoemiArango/GugarFront",
           isPrivate: false,
-          image: "/gugar.jpg" // Ruta de la imagen del proyecto
+          image: "/gugar.jpg"
         },
         {
           title: "SMS Notification System — CFE",
@@ -90,7 +152,7 @@ export const translations = {
           tech: ["Angular", "TypeScript", "Bootstrap", "HTML5"],
           github: null,
           isPrivate: true,
-          image: "/cfe.jpg" // Ruta de la imagen del proyecto
+          image: "/cfe.jpg"
         }
       ]
     }
