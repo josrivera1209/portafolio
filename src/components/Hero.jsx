@@ -8,7 +8,7 @@ const Hero = ({ language }) => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     return (
-        <section id="acerca" className="pt-32 pb-20 px-8 md:px-24 min-h-screen flex items-center">
+        <section id="acerca" className="pt-32 pb-8 px-8 md:px-24 min-h-screen flex items-center">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 w-full">
                 
                 {/* COLUMNA IZQUIERDA (Ocupa 7 de 12 columnas en PC) */}

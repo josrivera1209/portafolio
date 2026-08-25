@@ -7,7 +7,7 @@ const Projects = ({ language }) => {
     const t = translations[language].projects;
 
     return (
-        <section id="proyectos" className="py-20 px-8 md:px-24">
+        <section id="proyectos" className="pt-10 pb-20 px-8 md:px-24">
             <motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
