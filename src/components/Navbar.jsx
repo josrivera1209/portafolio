@@ -29,24 +29,24 @@ const Navbar = ({ language, setLanguage }) => {
                 initial={{ y: -50, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                className="flex items-center gap-6 px-6 py-3 bg-white/70 dark:bg-zinc-900/70 backdrop-blur-md rounded-full border border-zinc-200 dark:border-zinc-800 shadow-2xl transition-colors duration-300"
+                className="flex items-center gap-6 px-6 py-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md rounded-full border border-slate-200 dark:border-slate-800 shadow-2xl transition-colors duration-300"
             >
-                <ul className="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-600 dark:text-zinc-300">
+                <ul className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
                     {navLinks.map((link) => (
                         <li key={link.name}>
-                            <a href={link.href} className="hover:text-zinc-900 dark:hover:text-white transition-colors">
+                            <a href={link.href} className="hover:text-slate-900 dark:hover:text-white transition-colors">
                                 {link.name}
                             </a>
                         </li>
                     ))}
                 </ul>
 
-                <div className="hidden md:block w-px h-5 bg-zinc-300 dark:bg-zinc-700 transition-colors duration-300"></div>
+                <div className="hidden md:block w-px h-5 bg-slate-300 dark:bg-slate-700 transition-colors duration-300"></div>
 
-                <div className="flex items-center gap-4 text-zinc-500 dark:text-zinc-400">
+                <div className="flex items-center gap-4 text-slate-500 dark:text-slate-400">
                     <button 
                         onClick={() => setLanguage(language === 'ES' ? 'EN' : 'ES')}
-                        className="flex items-center gap-1 hover:text-zinc-900 dark:hover:text-white transition-colors text-sm font-bold w-12"
+                        className="flex items-center gap-1 hover:text-slate-900 dark:hover:text-white transition-colors text-sm font-bold w-12"
                         title="Cambiar idioma"
                     >
                         <Languages size={18} />
@@ -55,7 +55,7 @@ const Navbar = ({ language, setLanguage }) => {
                     
                     <button 
                         onClick={() => setIsDarkMode(!isDarkMode)}
-                        className="hover:text-zinc-900 dark:hover:text-white transition-colors"
+                        className="hover:text-slate-900 dark:hover:text-white transition-colors"
                         title="Cambiar tema"
                     >
                         {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}

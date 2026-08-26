@@ -11,7 +11,7 @@ function App() {
   const [language, setLanguage] = useState('ES');
 
   return (
-    <main className="bg-zinc-50 dark:bg-zinc-950 min-h-screen transition-colors duration-300">
+    <main className="bg-slate-50 dark:bg-slate-950 min-h-screen transition-colors duration-300">
       {/* Pasamos el idioma y la función para cambiarlo al Navbar */}
       <Navbar language={language} setLanguage={setLanguage} />
       {/* Contenedor central para limitar el ancho y que se vea elegante en monitores grandes */}
