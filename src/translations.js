@@ -110,6 +110,12 @@ export const translations = {
           date: "Septiembre 2022 – Agosto 2024"
         }
       ]
+    },
+    contact: {
+      title: "Hablemos",
+      description: "¿Tienes un proyecto, una vacante o una propuesta de colaboración? Estoy disponible para conectar y hablar sobre cómo puedo aportar valor a tu equipo.",
+      emailButton: "Enviar correo",
+      madeWith: "Diseñado y desarrollado con"
     }
   },
   EN: {
@@ -223,6 +229,12 @@ export const translations = {
           date: "September 2022 – August 2024"
         }
       ]
+    },
+    contact: {
+      title: "Let's Talk",
+      description: "Have a project, a job opportunity, or a collaboration in mind? I'm always open to connecting and discussing how I can contribute to your team.",
+      emailButton: "Send email",
+      madeWith: "Designed & built with"
     }
   }
 };

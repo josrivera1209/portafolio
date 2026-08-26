@@ -4,6 +4,7 @@ import Hero from "./components/Hero"
 import Projects from "./components/Projects"
 import Experience from "./components/Experience"
 import Education from "./components/Education"
+import Contact from "./components/Contact"
 
 function App() {
   // App.jsx ahora controla el idioma
@@ -20,6 +21,7 @@ function App() {
       <Projects language={language} />
       <Experience language={language} />
       <Education language={language} />
+      <Contact language={language} />
       </div>
     </main>
   )
