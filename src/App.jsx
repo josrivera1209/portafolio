@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Navbar from "./components/Navbar"
 import Hero from "./components/Hero"
 import Projects from "./components/Projects"
+import Experience from "./components/Experience"
 
 function App() {
   // App.jsx ahora controla el idioma
@@ -16,6 +17,7 @@ function App() {
       {/* Pasamos el idioma al Hero para que sepa qué textos mostrar */}
       <Hero language={language} />
       <Projects language={language} />
+      <Experience language={language} />
       </div>
     </main>
   )

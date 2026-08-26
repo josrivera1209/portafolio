@@ -70,10 +70,29 @@ export const translations = {
           title: "Sistema de Notificaciones SMS — CFE",
           date: "Mayo 2024 – Agosto 2024",
           description: "Diseñé y desarrollé un módulo Front-End responsivo para un sistema corporativo de envío de notificaciones. La interfaz facilitó la gestión de mensajes internos, priorizando la usabilidad y cumpliendo estrictos estándares de seguridad institucionales.",
-          tech: ["Angular", "TypeScript", "Bootstrap", "HTML5"],
+          tech: ["Laravel", "JavaScript", "Bootstrap", "HTML5", "CSS3"],
           github: null,
           isPrivate: true,
           image: "/cfe.jpg"
+        }
+      ]
+    },
+    experience: {
+      title: "Experiencia Laboral",
+      items: [
+        {
+          company: "EXPERTO CONSULTORÍA EMPRESARIAL",
+          role: "Desarrollador Front-End Móvil (Practicante)",
+          date: "Enero 2026 – Abril 2026",
+          description: "Desarrollo de la aplicación móvil HARSI Restaurante. Encargado de la creación de interfaces de usuario responsivas y de la integración de la experiencia de usuario (UX/UI) utilizando tecnologías móviles multiplataforma.",
+          tech: ["Flutter", "Dart", "Figma", "UI/UX"]
+        },
+        {
+          company: "Comisión Federal de Electricidad (CFE)",
+          role: "Desarrollador Front-End Web (Practicante)",
+          date: "Mayo 2024 – Agosto 2024",
+          description: "Diseño y desarrollo del módulo Front-End para un sistema corporativo de envío de notificaciones y mensajería SMS. Aseguramiento de accesibilidad, diseño responsivo y cumplimiento de estándares de seguridad institucionales.",
+          tech: ["Laravel", "JavaScript", "Bootstrap", "HTML5/CSS3"]
         }
       ]
     }
@@ -149,10 +168,29 @@ export const translations = {
           title: "SMS Notification System — CFE",
           date: "May 2024 – August 2024",
           description: "Designed and developed a responsive Front-End module for a corporate SMS notification system. The interface streamlined internal message management, prioritizing usability and strict institutional security standards.",
-          tech: ["Angular", "TypeScript", "Bootstrap", "HTML5"],
+          tech: ["Laravel", "JavaScript", "Bootstrap", "HTML5", "CSS3"],
           github: null,
           isPrivate: true,
           image: "/cfe.jpg"
+        }
+      ]
+    },
+    experience: {
+      title: "Experience",
+      items: [
+        {
+          company: "EXPERTO CONSULTORÍA EMPRESARIAL",
+          role: "Mobile Front-End Developer (Intern)",
+          date: "January 2026 – April 2026",
+          description: "Developed the HARSI Restaurant mobile application. Responsible for creating responsive user interfaces and integrating UX/UI principles using cross-platform mobile technologies.",
+          tech: ["Flutter", "Dart", "Figma", "UI/UX"]
+        },
+        {
+          company: "Comisión Federal de Electricidad (CFE)",
+          role: "Web Front-End Developer (Intern)",
+          date: "May 2024 – August 2024",
+          description: "Designed and developed the Front-End module for a corporate SMS notification system. Ensured accessibility, responsive design, and strict compliance with institutional security standards.",
+          tech: ["Laravel", "JavaScript", "Bootstrap", "HTML5/CSS3"]
         }
       ]
     }
