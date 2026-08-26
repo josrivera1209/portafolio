@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 // Cambiamos Github por Code para evitar el error de exportación
-import { Code, Lock, Image as ImageIcon } from 'lucide-react';
+import { Lock, Image as ImageIcon } from 'lucide-react';
+import { FaGithub } from 'react-icons/fa';
 import { translations } from '../translations';
 
 const Projects = ({ language }) => {
@@ -76,8 +77,7 @@ const Projects = ({ language }) => {
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center gap-2 text-zinc-900 dark:text-zinc-100 hover:text-teal-600 dark:hover:text-teal-400 transition-colors text-sm font-medium"
                                     >
-                                        {/* Usamos el ícono Code en lugar de Github */}
-                                        <Code size={18} />
+                                        <FaGithub size={18} />
                                         <span>{t.viewCode}</span>
                                     </a>
                                 )}

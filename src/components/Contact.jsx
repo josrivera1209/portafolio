@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-// Cambiamos Linkedin por UserCircle
-import { Mail, UserCircle, Code, MessageSquare, Heart } from 'lucide-react';
+import { Mail, Heart } from 'lucide-react';
+import { FaLinkedin, FaGithub, FaDiscord } from 'react-icons/fa';
 import { translations } from '../translations';
 
 const Contact = ({ language }) => {
@@ -49,8 +49,7 @@ const Contact = ({ language }) => {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-zinc-600 dark:text-zinc-400 hover:text-teal-600 dark:hover:text-teal-400 transition-colors"
                 >
-                    {/* Usamos UserCircle en lugar de Linkedin */}
-                    <UserCircle size={24} />
+                    <FaLinkedin size={24} />
                     <span className="font-medium">LinkedIn</span>
                 </a>
                 
@@ -60,12 +59,12 @@ const Contact = ({ language }) => {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-zinc-600 dark:text-zinc-400 hover:text-teal-600 dark:hover:text-teal-400 transition-colors"
                 >
-                    <Code size={24} />
+                    <FaGithub size={24} />
                     <span className="font-medium">GitHub</span>
                 </a>
 
                 <div className="flex items-center gap-2 text-zinc-600 dark:text-zinc-400 hover:text-teal-600 dark:hover:text-teal-400 transition-colors cursor-pointer" title="Usuario de Discord">
-                    <MessageSquare size={24} />
+                    <FaDiscord size={24} />
                     <span className="font-medium">josrivera_</span>
                 </div>
             </motion.div>
