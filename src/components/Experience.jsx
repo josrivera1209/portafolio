@@ -6,7 +6,7 @@ const Experience = ({ language }) => {
     const t = translations[language].experience;
 
     return (
-        <section id="experiencia" className="pt-10 pb-20 px-8 md:px-24">
+        <section id="experiencia" className="pt-5 pb-10 px-8 md:px-24">
             <motion.h2 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}

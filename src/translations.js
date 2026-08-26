@@ -95,6 +95,21 @@ export const translations = {
           tech: ["Laravel", "JavaScript", "Bootstrap", "HTML5/CSS3"]
         }
       ]
+    },
+    education: {
+      title: "Educación",
+      items: [
+        {
+          institution: "Universidad Tecnológica de los Valles Centrales de Oaxaca (UTVCO)",
+          degree: "Ingeniería en Desarrollo y Gestión de Software",
+          date: "Septiembre 2024 – Abril 2026"
+        },
+        {
+          institution: "Universidad Tecnológica de los Valles Centrales de Oaxaca (UTVCO)",
+          degree: "TSU en Tecnologías de la Información (Área Desarrollo de Software Multiplataforma)",
+          date: "Septiembre 2022 – Agosto 2024"
+        }
+      ]
     }
   },
   EN: {
@@ -191,6 +206,21 @@ export const translations = {
           date: "May 2024 – August 2024",
           description: "Designed and developed the Front-End module for a corporate SMS notification system. Ensured accessibility, responsive design, and strict compliance with institutional security standards.",
           tech: ["Laravel", "JavaScript", "Bootstrap", "HTML5/CSS3"]
+        }
+      ]
+    },
+    education: {
+      title: "Education",
+      items: [
+        {
+          institution: "Universidad Tecnológica de los Valles Centrales de Oaxaca (UTVCO)",
+          degree: "B.S. in Software Development and Management Engineering",
+          date: "September 2024 – April 2026"
+        },
+        {
+          institution: "Universidad Tecnológica de los Valles Centrales de Oaxaca (UTVCO)",
+          degree: "Associate Degree in IT (Cross-Platform Software Development)",
+          date: "September 2022 – August 2024"
         }
       ]
     }
