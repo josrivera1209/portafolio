@@ -74,7 +74,7 @@ const Contact = ({ language }) => {
             <div className="w-full pt-8 border-t border-zinc-200 dark:border-zinc-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-zinc-500 dark:text-zinc-500 transition-colors duration-300">
                 <p>© {new Date().getFullYear()} José Armando Rivera Jaimes.</p>
                 <p className="flex items-center gap-1">
-                    {t.madeWith} <Heart size={14} className="text-teal-600" /> en React & Tailwind
+                    {t.madeWith} <Heart size={14} className="text-teal-600" /> React & Tailwind
                 </p>
             </div>
         </section>
