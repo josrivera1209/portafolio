@@ -131,7 +131,7 @@ export const translations = {
       role: "Software Development Engineer.",
       description: "I am a software developer specializing in front-end and UI/UX development, passionate about creating modern, responsive, and user-friendly web and mobile applications. I enjoy turning ideas into functional digital solutions while continuously learning, improving my skills, and exploring new technologies. I am always interested in collaborating on exciting projects and contributing to open source.",
       cvButton: "Download CV",
-      cvFile: "/CV_2026.pdf",
+      cvFile: "/CV_2026_EN.pdf",
       profileImage: "/perfil.jpg",
       skillsTitle: "Technical Skills",
       techSkills: [
